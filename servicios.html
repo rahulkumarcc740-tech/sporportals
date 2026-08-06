@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios | BHD Barbershop</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/motion.css">
+</head>
+<body>
+  
+  <div class="page-transition">
+    <div class="loader-text">MENÚ</div>
+  </div>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <h4 style="margin:0; font-size: 1.5rem; letter-spacing: 0.2em;">BHD.</h4>
+      </a>
+      <ul class="nav-links flex gap-8 items-center">
+        <li><a href="servicios.html" class="nav-link active" style="color: var(--color-accent);">Servicios</a></li>
+        <li><a href="contacto.html" class="nav-link">Ubicación</a></li>
+        <li><a href="contacto.html" class="btn btn--outline" style="padding: 0.5rem 1.5rem; font-size: 0.8rem;">Reservar Cita</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main style="padding-top: var(--space-24);">
+    <section class="section" style="padding-bottom: var(--space-8);">
+      <div class="container text-center">
+        <h1 class="reveal-text"><span style="color: var(--color-text-primary);">NUESTRO</span></h1>
+        <h1 class="reveal-text delay-1"><span>MENÚ</span></h1>
+      </div>
+    </section>
+
+    <!-- Services Menu -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container grid grid-cols-2">
+        
+        <!-- Corte -->
+        <div class="service-card fade-up">
+          <h3 class="service-card__title">Corte Clásico BHD</h3>
+          <p>Asesoría personalizada, corte a tijera o máquina (fades), lavado con champú premium, secado y peinado con pomada o cera mate.</p>
+          <div class="service-card__price">$35.000 COP</div>
+        </div>
+
+        <!-- Barba -->
+        <div class="service-card fade-up delay-1">
+          <h3 class="service-card__title">Ritual de Barba</h3>
+          <p>Perfilado y rebaje de barba. Incluye el ritual tradicional de toalla caliente, masaje facial con aceites esenciales y afeitado a navaja libre.</p>
+          <div class="service-card__price">$25.000 COP</div>
+        </div>
+
+        <!-- Combo -->
+        <div class="service-card fade-up">
+          <h3 class="service-card__title">El Brotherhood (Combo)</h3>
+          <p>La experiencia completa. Corte de cabello clásico y ritual de barba completo. Incluye bebida de cortesía (café o whiskey).</p>
+          <div class="service-card__price">$55.000 COP</div>
+        </div>
+
+        <!-- Camuflaje -->
+        <div class="service-card fade-up delay-1">
+          <h3 class="service-card__title">Camuflaje de Canas</h3>
+          <p>Tinte especial para hombres que reduce las canas de forma natural y discreta, devolviendo juventud sin un look artificial.</p>
+          <div class="service-card__price">$40.000 COP</div>
+        </div>
+
+      </div>
+      
+      <div class="container text-center" style="margin-top: var(--space-16);">
+         <a href="contacto.html" class="btn fade-up">Agendar en Línea</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section" style="padding-bottom: var(--space-8); background-color: #0A0A0A;">
+    <div class="container flex justify-between items-center" style="border-top: 1px solid var(--color-border); padding-top: var(--space-4);">
+      <p style="margin: 0; color: var(--color-text-secondary);">&copy; 2026 BHD BARBERSHOP. BOGOTÁ.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

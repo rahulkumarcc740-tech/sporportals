@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <title>Consejos | El Buen Caballero</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">EL BUEN CABALLERO</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">La Tradición</a>
+                <a href="galeria.html">Galería</a>
+                <a href="blog.html">Consejos</a>
+                <a href="sucursal.html">Reservar Cita</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema"></button>
+        </div>
+    </header>
+
+    <main class="container" style="padding: var(--spacing-xl) 0; max-width: 800px;">
+        <h1 style="text-align: center; color: var(--accent-1); font-size: 3rem;">Consejos del Barbero</h1>
+        
+        <div style="margin-top: var(--spacing-lg); display: flex; flex-direction: column; gap: var(--spacing-lg);">
+            <article class="card">
+                <h2 style="font-size: 1.8rem; color: var(--text-color);">Cómo mantener tu Fade fresco</h2>
+                <p style="color: var(--text-color-light); margin-bottom: 1rem;">Un buen degradado requiere mantenimiento. Descubre con qué frecuencia debes visitar la barbería y cómo peinarlo en casa.</p>
+                <a href="#" class="btn btn-secondary">Leer Artículo</a>
+            </article>
+            <article class="card">
+                <h2 style="font-size: 1.8rem; color: var(--text-color);">Aceite vs. Bálsamo para Barba</h2>
+                <p style="color: var(--text-color-light); margin-bottom: 1rem;">¿Cuál es la diferencia y cuál necesitas? Todo depende de la longitud y el estilo de tu vello facial.</p>
+                <a href="#" class="btn btn-secondary">Leer Artículo</a>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container"><p>&copy; 2026 Barbería El Buen Caballero.</p></div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

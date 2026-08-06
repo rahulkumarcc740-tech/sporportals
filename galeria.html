@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería | El Buen Caballero</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">EL BUEN CABALLERO</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">La Tradición</a>
+                <a href="galeria.html">Galería</a>
+                <a href="blog.html">Consejos</a>
+                <a href="sucursal.html">Reservar Cita</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema"></button>
+        </div>
+    </header>
+
+    <main class="container" style="padding: var(--spacing-xl) 0;">
+        <h1 style="text-align: center; color: var(--accent-1); font-size: 3rem;">Nuestras Herramientas</h1>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--spacing-md); margin-top: var(--spacing-lg);">
+            
+            <div class="card" style="text-align: center;">
+                <div style="height: 200px; background: var(--bg-color-alt); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border-radius: var(--radius-md);">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--accent-1)" stroke-width="1.5"><path d="M4 14a8 8 0 0 1 16 0M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4M8 22v-2M16 22v-2M12 14v-4M10 6a2 2 0 1 1 4 0v4H10V6z"/></svg>
+                </div>
+                <h3>La Máquina</h3>
+            </div>
+            
+            <div class="card" style="text-align: center;">
+                <div style="height: 200px; background: var(--bg-color-alt); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border-radius: var(--radius-md);">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--accent-2)" stroke-width="1.5"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6z"/><path d="M5 10v6c0 3.3 2.7 6 6 6h2c3.3 0 6-2.7 6-6v-6"/></svg>
+                </div>
+                <h3>La Navaja Libre</h3>
+            </div>
+            
+            <div class="card" style="text-align: center;">
+                <div style="height: 200px; background: var(--bg-color-alt); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; border-radius: var(--radius-md);">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--accent-3)" stroke-width="1.5"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+                </div>
+                <h3>Toallas Calientes</h3>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container"><p>&copy; 2026 Barbería El Buen Caballero.</p></div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

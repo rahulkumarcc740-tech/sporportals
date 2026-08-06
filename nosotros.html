@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <title>Nosotros | El Buen Caballero</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">EL BUEN CABALLERO</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="nosotros.html">La Tradición</a>
+                <a href="galeria.html">Galería</a>
+                <a href="blog.html">Consejos</a>
+                <a href="sucursal.html">Reservar Cita</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema"></button>
+        </div>
+    </header>
+
+    <main class="container" style="padding: var(--spacing-xl) 0; text-align: center;">
+        <h1 style="color: var(--accent-1); font-size: 3rem;">La Herencia</h1>
+        <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto; color: var(--text-color-light);">
+            Fundada en el concepto de la masculinidad clásica, "El Buen Caballero" no es solo una barbería, es un refugio para el hombre que valora el buen servicio.
+        </p>
+        
+        <div style="display: flex; gap: var(--spacing-lg); justify-content: center; flex-wrap: wrap; margin-top: var(--spacing-lg);">
+            <div class="card" style="max-width: 350px; text-align: left;">
+                <h3 style="color: var(--accent-2); border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem;">El Oficio</h3>
+                <p>Rescatamos las técnicas de la vieja escuela. Desde el asentador de cuero para afilar la navaja, hasta la mezcla perfecta de jabón de afeitar batido a mano.</p>
+            </div>
+            <div class="card" style="max-width: 350px; text-align: left;">
+                <h3 style="color: var(--accent-3); border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem;">Nuestra Promesa</h3>
+                <p>Garantizamos no solo un corte impecable, sino una experiencia relajante donde puedes disfrutar de un buen café o bourbon mientras te atendemos.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container"><p>&copy; 2026 Barbería El Buen Caballero.</p></div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
